@@ -1,0 +1,670 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Zain Allateef — AI, NLP, deep learning and software development projects.">
+
+    <title>Zain Allateef</title>
+
+    <link rel="stylesheet" href="css/output.css">
+
+    <script>
+        try {
+            const theme = localStorage.getItem('theme');
+
+            if (
+                theme === 'dark' ||
+                (!theme && matchMedia('(prefers-color-scheme: dark)').matches)
+            ) {
+                document.documentElement.classList.add('dark');
+            }
+        } catch (_) {}
+    </script>
+
+</head>
+
+<body class="bg-[#faf9f6] text-zinc-900
+             dark:bg-zinc-950 dark:text-zinc-100 antialiased">
+
+
+    <!-- Reusable SVG Icons -->
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         aria-hidden="true"
+         class="absolute w-0 h-0 overflow-hidden">
+
+        <symbol id="brain" viewBox="0 0 24 24">
+            <path d="M12 5a3 3 0 0 0-5-2.2A4 4 0 0 0 4 7a4 4 0 0 0-1 7 4 4 0 0 0 4 5 3 3 0 0 0 5-2m0-12a3 3 0 0 1 5-2.2A4 4 0 0 1 20 7a4 4 0 0 1 1 7 4 4 0 0 1-4 5 3 3 0 0 1-5-2M12 5v12M7 8c0 2 2 3 3 3m7-3c0 2-2 3-3 3M7 15c1 0 2-1 2-2m8 2c-1 0-2-1-2-2"/>
+        </symbol>
+
+        <symbol id="file-search" viewBox="0 0 24 24">
+            <path d="M13 2H6a2 2 0 0 0-2 2v5m9-7 7 7v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2m9-16v7h7M9 16l4 4"/>
+            <circle cx="6.5" cy="13.5" r="3.5"/>
+        </symbol>
+
+        <symbol id="chat" viewBox="0 0 24 24">
+            <path d="M3 3h12v9H8l-5 4V3Zm15 5h3v13l-5-4h-5v-2"/>
+        </symbol>
+
+        <symbol id="chart" viewBox="0 0 24 24">
+            <path d="M4 20V10m8 10V4m8 16V7"
+                  stroke-width="4"/>
+        </symbol>
+
+        <symbol id="briefcase" viewBox="0 0 24 24">
+            <rect x="3" y="7" width="18" height="14" rx="2"/>
+            <path d="M8 7V4h8v3M3 12a22 22 0 0 0 18 0M12 13v2"/>
+        </symbol>
+
+        <symbol id="book" viewBox="0 0 24 24">
+            <path d="M12 6C8 3 4 4 2 5v15c4-2 7-2 10 0 3-2 6-2 10 0V5c-2-1-6-2-10 1Zm0 0v14"/>
+        </symbol>
+
+    </svg>
+
+
+    <!-- Header -->
+
+    <header class="max-w-5xl mx-auto px-6 sm:px-10
+                   py-7 flex items-center justify-between gap-4">
+
+        <a href="#home"
+           class="text-2xl font-bold tracking-tight">
+            zain.
+        </a>
+
+        <nav aria-label="Main navigation"
+             class="flex items-center gap-4 sm:gap-7 text-sm">
+
+            <a href="#projects" class="hover:opacity-60">
+                Projects
+            </a>
+
+            <a href="#contact" class="hover:opacity-60">
+                Contact
+            </a>
+
+            <button id="theme-toggle"
+                    type="button"
+                    aria-label="Toggle dark mode"
+                    class="theme-button">
+                Dark
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main class="max-w-5xl mx-auto px-6 sm:px-10">
+
+
+        <!-- SECTION 1: Introduction -->
+
+        <section id="home"
+                 class="pt-12 pb-14 md:pt-20 md:pb-20">
+
+            <div class="max-w-3xl">
+
+                <h1 class="text-4xl sm:text-5xl font-bold
+                           tracking-tight leading-tight mb-4">
+
+                    Hi y’all, it’s Zain
+
+                </h1>
+
+                <p class="text-xl sm:text-2xl font-medium
+                          text-zinc-500 dark:text-zinc-400
+                          leading-relaxed">
+
+                    A curious person obsessed with Natural Language Processing
+                    and neural networks
+
+                </p>
+
+                <p class="mt-5 text-sm sm:text-base
+                          leading-relaxed text-zinc-600
+                          dark:text-zinc-400">
+
+                    AI enthusiast, developer and continuous learner.
+                    Exploring the mathematics behind intelligence
+                    and building things along the way.
+
+                    I enjoy working with NLP, deep learning
+                    and software development, and learning
+                    how things work from the ground up.
+
+                </p>
+
+                <div class="flex flex-wrap gap-3 mt-6">
+
+                    <a href="#projects" class="primary-link">
+                        Explore my work
+                    </a>
+
+                    <a href="https://github.com/zaynallateef"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="secondary-link">
+                        GitHub
+                    </a>
+
+                    <a href="https://www.kaggle.com/zainallateef"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="secondary-link">
+                        Kaggle
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/zain-allateef/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="secondary-link">
+                        LinkedIn
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION 2: Projects -->
+
+        <section id="projects"
+                 class="py-12 border-t border-zinc-200
+                        dark:border-zinc-800">
+
+            <h2 class="text-2xl sm:text-3xl font-semibold
+                       tracking-tight mb-6">
+
+                Selected projects
+
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2
+                        gap-4 sm:gap-5">
+
+
+                <!-- Neural Networks From Scratch -->
+
+                <a class="project-card"
+                   href="https://github.com/zaynallateef/Neural-Networks-From-Scratch"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <div class="project-art art-sage">
+
+                        <svg aria-hidden="true">
+                            <use href="#brain"/>
+                        </svg>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-label">
+                            Deep Learning
+                        </p>
+
+                        <div class="project-heading">
+                            <h3>Neural Networks From Scratch</h3>
+                        </div>
+
+                        <p class="project-description">
+
+                            Understanding neural networks through
+                            mathematics and NumPy. Five notebooks
+                            covering layers, loss, backpropagation
+                            and gradient descent.
+
+                        </p>
+
+                    </div>
+
+                </a>
+
+
+                <!-- PDF RAG System -->
+
+                <a class="project-card"
+                   href="https://github.com/zaynallateef/PDF_RAG_System"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <div class="project-art art-blue">
+
+                        <svg aria-hidden="true">
+                            <use href="#file-search"/>
+                        </svg>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-label">
+                            NLP / LLMs
+                        </p>
+
+                        <div class="project-heading">
+                            <h3>PDF RAG System</h3>
+                        </div>
+
+                        <p class="project-description">
+
+                            Research paper question answering
+                            with semantic retrieval, FAISS and
+                            Qwen2.5, with source and page references.
+
+                        </p>
+
+                    </div>
+
+                </a>
+
+
+                <!-- QA Chatbot LSTM -->
+
+                <a class="project-card"
+                   href="https://github.com/zaynallateef/QA-Chatbot-LSTM"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <div class="project-art art-rose">
+
+                        <svg aria-hidden="true">
+                            <use href="#chat"/>
+                        </svg>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-label">
+                            Deep Learning / NLP
+                        </p>
+
+                        <div class="project-heading">
+                            <h3>QA Chatbot LSTM</h3>
+                        </div>
+
+                        <p class="project-description">
+
+                            Context-based question answering
+                            using LSTM, memory-network concepts
+                            and the bAbI dataset.
+
+                        </p>
+
+                    </div>
+
+                </a>
+
+
+                <!-- KaggleJo -->
+
+                <a class="project-card"
+                   href="https://github.com/zaynallateef/KaggleJo"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <div class="project-art art-sky">
+
+                        <svg aria-hidden="true">
+                            <use href="#chart"/>
+                        </svg>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-label">
+                            Data Science / Full Stack
+                        </p>
+
+                        <div class="project-heading">
+                            <h3>KaggleJo</h3>
+                        </div>
+
+                        <p class="project-description">
+
+                            A community directory and leaderboard
+                            for Jordanian Kagglers, with rankings,
+                            filters and profile comparisons.
+
+                        </p>
+
+                    </div>
+
+                </a>
+
+
+                <!-- Job Board System -->
+
+                <a class="project-card"
+                   href="https://github.com/zaynallateef/Job-Board-System"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <div class="project-art art-mint">
+
+                        <svg aria-hidden="true">
+                            <use href="#briefcase"/>
+                        </svg>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-label">
+                            Full Stack
+                        </p>
+
+                        <div class="project-heading">
+                            <h3>Job Board System</h3>
+                        </div>
+
+                        <p class="project-description">
+
+                            A Laravel and MySQL job board with
+                            authentication, advanced filters,
+                            JD salaries and PDF CV uploads.
+
+                        </p>
+
+                    </div>
+
+                </a>
+
+
+                <!-- Book Reviews System -->
+
+                <a class="project-card"
+                   href="https://github.com/zaynallateef/Book-Reviews-System"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <div class="project-art art-sand">
+
+                        <svg aria-hidden="true">
+                            <use href="#book"/>
+                        </svg>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-label">
+                            Backend Development
+                        </p>
+
+                        <div class="project-heading">
+                            <h3>Book Reviews System</h3>
+                        </div>
+
+                        <p class="project-description">
+
+                            Book discovery, reviews, ratings and
+                            filtering using Laravel, Eloquent
+                            relationships and caching.
+
+                        </p>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+            <a href="https://github.com/zaynallateef?tab=repositories"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-block mt-7 text-sm underline
+                      underline-offset-4 hover:opacity-60">
+
+                View all my repositories
+
+            </a>
+
+        </section>
+
+
+
+        <!-- SECTION 3: Contact and Footer -->
+
+        <footer id="contact"
+                class="pt-12 pb-7 border-t border-zinc-200
+                       dark:border-zinc-800">
+
+            <h2 class="text-3xl font-semibold tracking-tight mb-4">
+
+                Let's connect
+
+            </h2>
+
+            <p class="text-sm sm:text-base text-zinc-500
+                      dark:text-zinc-400 max-w-xl
+                      leading-relaxed mb-6">
+
+                Interested in collaborating, discussing AI
+                or just having a conversation about technology?
+                Feel free to reach out.
+
+            </p>
+
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+
+    <!-- Left Side: Contact Cards -->
+
+    <div class="flex flex-col min-w-0">
+
+        <div class="grid grid-cols-2 gap-3 flex-1 auto-rows-fr">
+
+            <a class="contact-card flex flex-col justify-center"
+               href="https://github.com/zaynallateef"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <strong>GitHub</strong>
+                <p>@zaynallateef</p>
+
+            </a>
+
+            <a class="contact-card flex flex-col justify-center"
+               href="https://www.kaggle.com/zainallateef"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <strong>Kaggle</strong>
+                <p>@zainallateef</p>
+
+            </a>
+
+            <a class="contact-card flex flex-col justify-center"
+               href="https://www.linkedin.com/in/zain-allateef/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <strong>LinkedIn</strong>
+                <p>Zain Allateef</p>
+
+            </a>
+
+            <a class="contact-card flex flex-col justify-center min-w-0"
+               href="mailto:zayn.allateef@gmail.com">
+
+                <strong>Email</strong>
+                <p class="break-all">zayn.allateef@gmail.com</p>
+
+            </a>
+
+        </div>
+
+        <!-- Buttons -->
+
+        <div class="grid grid-cols-2 gap-3 mt-3">
+
+            <button id="copy-email"
+                    type="button"
+                    class="secondary-link w-full justify-center text-center">
+
+                Copy email address
+
+            </button>
+
+            <a href="assets/documents/resume.pdf"
+               download="Zain_Allateef_Resume.pdf"
+               class="primary-link w-full justify-center text-center">
+
+                Download Resume
+
+            </a>
+
+        </div>
+
+        <span id="copy-status"
+              role="status"
+              class="sr-only">
+        </span>
+
+    </div>
+
+    <!-- Right Side: Ye Image -->
+
+    <figure class="w-full min-w-0">
+
+        <img src="assets/images/ye.jpeg"
+             width="640"
+             height="445"
+             alt="Kanye West quote"
+             class="block w-full h-auto rounded-lg">
+
+    </figure>
+
+</div>
+
+            <!-- Bottom Footer -->
+
+            <div class="mt-10 pt-6 border-t border-zinc-200
+                        dark:border-zinc-800 flex flex-wrap
+                        items-center justify-between gap-3
+                        text-xs sm:text-sm text-zinc-500">
+
+                <p>
+                    © <span id="year">2026</span> Zain Allateef.
+                </p>
+
+            
+
+                <a href="#home" class="hover:underline">
+                    Back to top
+                </a>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+
+
+    <!-- JavaScript -->
+
+    <script>
+
+        // Dark Mode
+
+        const themeToggle =
+            document.getElementById('theme-toggle');
+
+        function updateTheme() {
+
+            const dark =
+                document.documentElement.classList.contains('dark');
+
+            themeToggle.textContent = dark ? 'Light' : 'Dark';
+
+            themeToggle.setAttribute(
+                'aria-pressed',
+                String(dark)
+            );
+        }
+
+        updateTheme();
+
+        themeToggle.addEventListener('click', () => {
+
+            const dark =
+                document.documentElement.classList.toggle('dark');
+
+            try {
+                localStorage.setItem(
+                    'theme',
+                    dark ? 'dark' : 'light'
+                );
+            } catch (_) {}
+
+            updateTheme();
+
+        });
+
+
+        // Copy Email
+
+        const copyButton =
+            document.getElementById('copy-email');
+
+        let copyTimer;
+
+        copyButton.addEventListener('click', async () => {
+
+            clearTimeout(copyTimer);
+
+            let message;
+
+            try {
+
+                await navigator.clipboard.writeText(
+                    'zayn.allateef@gmail.com'
+                );
+
+                message = 'Email copied!';
+
+            } catch (_) {
+
+                message = 'zayn.allateef@gmail.com';
+
+            }
+
+            copyButton.textContent = message;
+
+            document.getElementById('copy-status').textContent =
+                message;
+
+            copyTimer = setTimeout(() => {
+
+                copyButton.textContent = 'Copy email address';
+
+            }, 2500);
+
+        });
+
+
+        // Automatic Copyright Year
+
+        document.getElementById('year').textContent =
+            new Date().getFullYear();
+
+    </script>
+
+</body>
+</html>
